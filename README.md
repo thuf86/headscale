@@ -1,3 +1,17 @@
+# 🌐 Headscale — Controle de redes privadas
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Tailscale-blue) ![Contexto](https://img.shields.io/badge/Contexto-WireGuard-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Implementação autogerenciada e open source do servidor de controle Tailscale.
+
+> Apresentação complementar em português. A documentação original, seus créditos e referências estão preservados abaixo. Os procedimentos de instalação não foram revalidados nesta revisão documental.
+
+---
+
+## 📚 Documentação original
+
 ![headscale logo](./docs/logo/headscale3_header_stacked_left.png)
 
 ![ci](https://github.com/juanfont/headscale/actions/workflows/test.yml/badge.svg)
